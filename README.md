@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Takuba5 👋
 
-<!--
-**takuba5/takuba5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning cybersecurity and building tools in Java.
 
-Here are some ideas to get you started:
+## 🔭 Currently
+- Building [Takuba Multi Tool](https://github.com/takuba5/Takuba-Multi-Tool)
+- Learning JavaFX and network security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Basic-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-0A66C2?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+
+## 📊 Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=takuba5&show_icons=true&theme=tokyonight)
