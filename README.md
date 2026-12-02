@@ -3,7 +3,7 @@
 Learning cybersecurity and building tools in Java.
 
 ## 🔭 Currently
-- Building **Takuba Multi Tool** 🔒 *(private repository, public release coming later)*
+- Building **Takuba Multi Tool** 🔒 [*(Takuba-Multi-Tool)*](https://github.com/takuba5/Takuba-Multi-Tool)
 - Learning JavaFX and network security
 
 ## 🛠️ Tech stack
